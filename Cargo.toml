@@ -8,4 +8,6 @@ name = "hash32"
 repository = "https://github.com/rust-embedded-community/hash32"
 version = "1.0.0"
 edition = "2021"
-rust-version = "1.56"
+# rust-version = "1.56"
+
+#[workspace]
